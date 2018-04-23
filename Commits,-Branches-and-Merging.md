@@ -14,3 +14,8 @@ $git add index.html
 $git commit -m "After some manual labor we reformated the code this fixes#2"
 ```
 If merged the issue #2 from the issues will be magically resolved!
+
+Now back to the decoupling
+### yes milord
+
+
