@@ -18,4 +18,4 @@ If merged the issue #2 from the issues will be magically resolved!
 Now back to the decoupling
 ### yes milord
 
-
+After some work whiteout braking the current workflow of the master branch we can create a merge request so that the master owner can approve or reject our changes. 
