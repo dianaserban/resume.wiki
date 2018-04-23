@@ -1,4 +1,4 @@
-# A good reason to branch
+## A good reason to branch
 
 ### Let's start by cloning our repository.
 
@@ -30,3 +30,5 @@ and changing to the branch task/1-decoupling
 ```
 $git checkout task/1-decoupling
 ```
+***
+Voila a good reason to branch
