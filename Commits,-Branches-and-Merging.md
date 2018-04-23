@@ -6,4 +6,11 @@ We used the [git clone](https://git-scm.com/docs/git-clone) command
 Now because we're not really allowed to make changes we're gonna make our new branch.
 
 `$git checkout -b task/1-decoupling`
-
+### work work
+After some magic we manage to fix issue #2
+When using github and issues you can commit using this message:
+```
+$git add index.html
+$git commit -m "After some manual labor we reformated the code this fixes#2"
+```
+If merged the issue #2 from the issues will be magically resolved!
