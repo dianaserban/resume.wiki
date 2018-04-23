@@ -19,3 +19,12 @@ Now back to the decoupling
 ### yes milord
 
 After some work whiteout braking the current workflow of the master branch we can create a merge request so that the master owner can approve or reject our changes. 
+
+The master can review the changes by pulling all branches
+```
+$git pull
+``
+and changing to the branch task/1-decoupling 
+```
+$git checkout task/1-decoupling
+```
