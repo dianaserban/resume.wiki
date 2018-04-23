@@ -1,3 +1,5 @@
+# A good reason to branch
+
 ### Let's start by cloning our repository.
 
 `$git clone git@github.com:dianaserban/resume.git resume`
