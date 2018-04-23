@@ -25,7 +25,7 @@ After some work whiteout braking the current workflow of the master branch we ca
 The master can review the changes by pulling all branches
 ```
 $git pull
-``
+```
 and changing to the branch task/1-decoupling 
 ```
 $git checkout task/1-decoupling
